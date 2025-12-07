@@ -1,0 +1,6 @@
+Basketball;Žalgiris;Kaunas;Andrea Trinchieri;30
+Basketball;Rytas;Vilnius;Gintaras Leonavičius;25
+Basketball;Lietkabelis;Panevėžys;Nenad Čanak;26
+Football;Sūduva;Marijampolė;Miguel Moreira;28
+Football;Žalgiris;Kaunas;Rokas Garastas;22
+Football;Hegelmann;Kaunas;Andrius Skerla;24
